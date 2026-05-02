@@ -1,6 +1,8 @@
 import { useContext } from "react";
 import { Sun, Moon } from "lucide-react";
 import { ThemeContext } from "../context/ThemeContext";
+import RESUME from '../assets/Amrin_Fathima.pdf';
+
 
 export default function Navbar() {
   const { toggleTheme, theme } = useContext(ThemeContext);
@@ -39,7 +41,7 @@ export default function Navbar() {
 
           {/* Resume */}
           <a
-            href="/Amrin_CV.pdf"
+            href={RESUME}
             download
             className="px-4 py-2 rounded-lg bg-indigo-500 hover:bg-indigo-600 
                        text-white text-sm font-medium transition shadow-sm"

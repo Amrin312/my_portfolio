@@ -26,8 +26,8 @@ const projects = [
     title: "Food Application",
     image: food_IMG,
     desc: "A full-scale delivery platform featuring real-time tracking, Stripe integration, and complex cart state management.",
-    tech: ["React", "Tailwind CSS"],
-    github: "https://github.com/Amrin312/invoice",
+    tech: ["React", "Tailwind CSS", "JavaScript (ES6)"],
+    github: "https://github.com/Amrin312/food_app",
   },
 ];
 
@@ -35,9 +35,10 @@ const Projects = () => {
   return (
     <section id="projects" className="py-16 bg-white dark:bg-gray-900 transition-colors duration-300">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="flex justify-between items-center">
+
+          <div className="flex flex-col md:flex-row gap-5 justify-between items-center">
             <h3 className="text-3xl font-semibold text-gray-900 dark:text-white">Featured Projects</h3>
-            <a href="https://github.com/Amrin312" className="flex gap-2 text-indigo-500 hover:text-indigo-600 text-bold"> View all projects <ArrowRight className='w-4' /></a>
+            <a href="https://github.com/Amrin312" target='_blank' className="flex gap-2 text-indigo-500 hover:text-indigo-600 text-bold"> View all projects <ArrowRight className='w-4' /></a>
           </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-20 ">

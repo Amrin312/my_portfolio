@@ -8,7 +8,7 @@ const Home = () => {
       id="hero"
       className="min-h-screen flex items-center justify-center bg-white dark:bg-gray-900 transition-colors duration-300"
     >
-      <div className="max-w-6xl mx-auto px-6 text-center">
+      <div className="max-w-6xl mx-auto px-6 text-center mt-10">
 
         <div className="max-w-3xl mx-auto space-y-6">
 
@@ -17,7 +17,7 @@ const Home = () => {
             3+ Years Experience
           </p>
 
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight text-gray-900 dark:text-white">
+          <h1 className="text-2xl md:text-4xl md:text-5xl font-bold leading-tight text-gray-900 dark:text-white">
             MERN Stack Developer building
             <span className="block text-indigo-500 dark:text-indigo-400">
               scalable & user-focused web apps
