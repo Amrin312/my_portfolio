@@ -25,7 +25,7 @@ const Skills = () => {
             </h3>
 
             <div className="mt-6 flex flex-wrap gap-3">
-              {["React", "JavaScript (ES6+)", "Tailwind CSS", "HTML5", "CSS3", "Bootstrap"].map(skill => (
+              {["React", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "HTML5", "CSS3", "Bootstrap"].map(skill => (
                 <span
                   key={skill}
                   className="px-4 py-2 text-sm font-medium 

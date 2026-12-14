@@ -1,7 +1,7 @@
 import { useContext } from "react";
 import { Sun, Moon } from "lucide-react";
 import { ThemeContext } from "../context/ThemeContext";
-import RESUME from '../assets/Amrin_Fathima.pdf';
+import RESUME from '../assets/amrin_resume.pdf';
 
 
 export default function Navbar() {

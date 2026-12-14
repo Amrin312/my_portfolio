@@ -2,6 +2,7 @@ import React from 'react';
 import devTinder from "../assets/dev_tinder.png";
 import aiInvoice from "../assets/ai.png";
 import food_IMG from "../assets/food.png";
+import kanban_board from "../assets/kanban_board.png";
 import { ArrowRight } from 'lucide-react';
 
 
@@ -28,6 +29,13 @@ const projects = [
     desc: "A full-scale delivery platform featuring real-time tracking, Stripe integration, and complex cart state management.",
     tech: ["React", "Tailwind CSS", "JavaScript (ES6)"],
     github: "https://github.com/Amrin312/food_app",
+  },
+  {
+    title: "Kanban Board",
+    image: kanban_board,
+    desc: "An interactive Kanban task management application featuring drag-and-drop functionality, dynamic task creation, and real-time task organization across customizable workflow columns.",
+    tech: ["React", "TypeScript",  "JavaScript (ES6)", "Tailwind CSS"],
+    github: "https://github.com/Amrin312/kanban_board",
   },
 ];
 

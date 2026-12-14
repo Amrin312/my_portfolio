@@ -15,17 +15,6 @@ const experiences = [
     ],
   },
   {
-    role: "Junior Web Developer",
-    company: "EITB Global Solutions",
-    duration: "Aug 2023 – Dec 2023",
-    stack: "React.js, Redux, Tailwind CSS",
-    points: [
-      "Developed reusable components and integrated REST APIs",
-      "Built responsive mobile-first UI using Tailwind CSS",
-      "Resolved UI performance and rendering issues",
-    ],
-  },
-  {
     role: "Frontend Developer Intern",
     company: "Codim Solutions & Services LLP",
     duration: "Dec 2022 – Jul 2023",

@@ -1,6 +1,6 @@
 import { ArrowDown } from "lucide-react";
 import React from "react";
-import RESUME from '../assets/Amrin_Fathima.pdf';
+import RESUME from '../assets/amrin_resume.pdf';
 
 const Home = () => {
   return (
@@ -14,7 +14,7 @@ const Home = () => {
 
           <p className="uppercase tracking-widest text-xs md:text-sm text-gray-500 dark:text-gray-400 border border-gray-300 dark:border-gray-600 
                          text-gray-800 dark:text-gray-200 inline-flex p-2 rounded-lg">
-            3+ Years Experience
+            3 Years Experience
           </p>
 
           <h1 className="text-2xl md:text-4xl md:text-5xl font-bold leading-tight text-gray-900 dark:text-white">
@@ -25,7 +25,7 @@ const Home = () => {
           </h1>
 
           <p className="text-gray-600 dark:text-gray-300 text-base md:text-lg">
-            I design and develop fast, responsive applications using React, Node.js, and modern web technologies.
+            I design and develop fast, responsive applications using React, Node.js, TypeScript, JavaScript and modern web technologies.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 pt-4">
